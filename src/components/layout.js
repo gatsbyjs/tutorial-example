@@ -7,6 +7,8 @@ import {
   navLinkItem,
   navLinkText,
   siteTitle,
+  footer,
+  footerLink,
 } from './layout.module.css'
 
 const Layout = ({ pageTitle, children }) => {
@@ -46,6 +48,11 @@ const Layout = ({ pageTitle, children }) => {
         <h1 className={heading}>{pageTitle}</h1>
         {children}
       </main>
+      <footer className={footer}>
+        <p>
+          Powered by <a href="https://deployhq.com/" className={footerLink} target="_blank" rel="noopener noreferrer">DeployHQ</a>
+        </p>
+      </footer>
     </div>
   )
 }
